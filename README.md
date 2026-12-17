@@ -2,7 +2,7 @@
 
 Personal developer portfolio showcasing my Java Full Stack Development projects, technical skills, internship experience, and contact details.
 
-**Live site:** https://YOUR-SITE-URL/
+**Live site:** https://portfolio-seven-zeta-xf2dui6aqi.vercel.app/
 
 ## Tech Stack
 
